@@ -1,0 +1,17 @@
+{
+  "_aviso": "Valores ILUSTRATIVOS. Substitua pelos parametros da sua operacao.",
+  "baterias_por_semana": 60,
+  "semanas_observadas": 19,
+  "numero_karts": 40,
+  "karts_por_bateria": 15,
+  "voltas_por_kart": 22,
+  "cv_erro_exposicao": 0.20,
+  "mao_de_obra_por_reparo": 50.0,
+  "franquias": [0, 50, 100, 200, 300, 500],
+  "prior_gama_forma": 0.5,
+  "iteracoes": 6000,
+  "semente": 11,
+  "inicio_observacao": "2026-05-26",
+  "fim_observacao": "2026-10-07",
+  "data_corte_validacao": "2026-08-16"
+}
